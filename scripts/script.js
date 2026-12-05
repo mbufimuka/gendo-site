@@ -131,7 +131,8 @@ function initSlider() {
       el.setAttribute('aria-selected', String(n === i));
     });
     dots.forEach((el, n) => el.classList.toggle('is-active', n === i));
-    slides.forEach((el, n) => el.setAttribute('aria-hidden', String(n !== i)));
+    // inert убирает скрытые слайды и их кнопки из фокуса и дерева доступности
+    slides.forEach((el, n) => { el.inert = n !== i; });
   };
   gallery.goTo = goTo;
 

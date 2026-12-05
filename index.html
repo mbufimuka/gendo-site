@@ -9,7 +9,9 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,700;1,400&display=swap" rel="stylesheet">
+  <!-- Шрифты грузятся без блокировки отрисовки (media="print" → "all" после загрузки) -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,700;1,400&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,700;1,400&display=swap" rel="stylesheet"></noscript>
 
   <link rel="stylesheet" href="styles/style.css">
   <link rel="stylesheet" href="styles/responsive.css">
@@ -80,6 +82,8 @@
         </div>
         <div class="hero__card">
           <img class="hero__pass" src="assets/images/hero-pass.webp" width="500" height="349"
+               srcset="assets/images/hero-pass-600.webp 600w, assets/images/hero-pass.webp 1000w"
+               sizes="(max-width: 767px) 90vw, 500px" fetchpriority="high"
                alt="Пропуск сотрудника NERV с портретом Гэндо Икари">
         </div>
       </div>
@@ -89,7 +93,7 @@
     <section class="section section--dark" id="about" aria-labelledby="about-title">
       <div class="container section__inner">
         <div class="about">
-          <img class="about__portrait reveal" src="assets/images/portrait.jpg" width="400" height="520"
+          <img class="about__portrait reveal" src="assets/images/portrait.jpg" width="400" height="520" loading="lazy"
                alt="Гэндо Икари сидит, сцепив руки перед лицом, очки бликуют">
           <div class="about__text reveal">
             <div class="section-head">
@@ -571,7 +575,7 @@
               <textarea class="field__input field__input--area" id="message" name="message" placeholder="Ваше сообщение…" rows="4"></textarea>
               <p class="field__error" id="message-error" aria-live="polite"></p>
             </div>
-            <input type="text" name="_gotcha" class="form__trap" tabindex="-1" autocomplete="off">
+            <input type="text" name="_gotcha" class="form__trap" tabindex="-1" autocomplete="off" aria-label="Не заполняйте это поле">
             <p class="form__note">Данные будут переданы автору сайта через сервис Formspree.</p>
             <p class="form__status" aria-live="assertive"></p>
             <button class="btn btn--primary form__submit" type="submit">Отправить</button>
