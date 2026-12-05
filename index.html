@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="ru" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GENDO. Командующий Nerv — сайт-визитка Гэндо Икари</title>
+  <meta name="description" content="Фан-сайт о Гэндо Икари, командующем Nerv из аниме «Евангелион»: биография, мотивация, Nerv и Seele, галерея адаптаций, цитаты и лор.">
+  <link rel="icon" href="assets/images/nerv-logo.webp" type="image/webp">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,700;1,400&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles/style.css">
+  <link rel="stylesheet" href="styles/responsive.css">
+</head>
+<body>
+
+  <!-- ===================== ШАПКА ===================== -->
+  <header class="header" id="top">
+    <div class="header__inner container">
+      <a class="logo" href="#top" aria-label="GENDO — на главную">
+        <img class="logo__emblem" src="assets/images/nerv-logo.webp" alt="" width="40" height="40">
+        <span class="logo__text">GENDO<span class="logo__dot">.</span></span>
+      </a>
+
+      <nav class="nav" aria-label="Основное меню">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="#about">О персонаже</a></li>
+          <li><a class="nav__link" href="#nerv">Nerv</a></li>
+          <li><a class="nav__link" href="#gallery">Галерея</a></li>
+          <li><a class="nav__link" href="#quotes">Цитаты</a></li>
+          <li><a class="nav__link" href="#contact">Контакты</a></li>
+        </ul>
+      </nav>
+
+      <button class="burger" type="button" aria-label="Открыть меню" aria-controls="mobile-menu" aria-expanded="false">
+        <span class="burger__line"></span>
+        <span class="burger__line"></span>
+        <span class="burger__line"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Мобильное меню (оверлей) -->
+  <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+    <div class="mobile-menu__top">
+      <a class="logo" href="#top" data-menu-link>
+        <img class="logo__emblem" src="assets/images/nerv-logo.webp" alt="" width="40" height="40">
+        <span class="logo__text">GENDO<span class="logo__dot">.</span></span>
+      </a>
+      <button class="mobile-menu__close" type="button" aria-label="Закрыть меню">
+        <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M1 1l16 16M17 1L1 17" stroke="currentColor" stroke-width="2"/></svg>
+      </button>
+    </div>
+    <nav aria-label="Мобильное меню">
+      <ol class="mobile-menu__list">
+        <li><a class="mobile-menu__link" href="#about" data-menu-link><span class="mobile-menu__num">01</span>О персонаже</a></li>
+        <li><a class="mobile-menu__link" href="#nerv" data-menu-link><span class="mobile-menu__num">02</span>Nerv</a></li>
+        <li><a class="mobile-menu__link" href="#gallery" data-menu-link><span class="mobile-menu__num">03</span>Галерея</a></li>
+        <li><a class="mobile-menu__link" href="#quotes" data-menu-link><span class="mobile-menu__num">04</span>Цитаты</a></li>
+        <li><a class="mobile-menu__link" href="#contact" data-menu-link><span class="mobile-menu__num">05</span>Контакты</a></li>
+      </ol>
+    </nav>
+    <div class="mobile-menu__motto">
+      <p>God’s in his heaven. All’s right with the world.</p>
+      <p class="mobile-menu__author">@mbufimuka</p>
+    </div>
+  </div>
+
+  <main>
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__inner container">
+        <div class="hero__content">
+          <p class="eyebrow">Командующий NERV</p>
+          <h1 class="hero__title" id="hero-title">Гэндо<br class="hero__br"> Икари</h1>
+          <p class="hero__quote">«Я не могу поверить, что кто-то может меня любить».</p>
+          <a class="btn btn--primary hero__btn" href="#about">Узнать больше ↓</a>
+        </div>
+        <div class="hero__card">
+          <img class="hero__pass" src="assets/images/hero-pass.webp" width="500" height="349"
+               alt="Пропуск сотрудника NERV с портретом Гэндо Икари">
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 01 О ПЕРСОНАЖЕ ===================== -->
+    <section class="section section--dark" id="about" aria-labelledby="about-title">
+      <div class="container section__inner">
+        <div class="about">
+          <img class="about__portrait reveal" src="assets/images/portrait.jpg" width="400" height="520"
+               alt="Гэндо Икари сидит, сцепив руки перед лицом, очки бликуют">
+          <div class="about__text reveal">
+            <div class="section-head">
+              <p class="eyebrow">01 — Биография</p>
+              <h2 class="section-head__title" id="about-title">О персонаже</h2>
+            </div>
+            <p class="text">Гэндо Икари — командующий Nerv, муж «погибшей» Юи Икари и эмоционально далёкий отец Синдзи. Урождённый Рокубунги, после женитьбы на Юи он взял её фамилию, а позже возглавил сначала Gehirn, затем Nerv. Вместе с заместителем Кодзо Фуюцуки он отвечает за оборону Токио-3 и реализацию Проекта совершенствования человечества.</p>
+            <p class="text">О его детстве известно мало. Во время учёбы он познакомился с Юи и подружился с Фуюцуки, а в 2001 году у Гэндо и Юи родился сын Синдзи. После неудачного испытания Евы-01 и «смерти» Юи он стал холодным и отстранённым и отправил сына жить к учителю. Ради своего плана он использовал Наоко Акаги и её дочь Рицуко.</p>
+            <p class="text">Блестящий учёный и политик, преданный своей организации, он без колебаний использует людей в своих интересах. Но главная его мотивация — любовь к Юи: Проект совершенствования для него лишь способ снова быть с ней. За холодностью скрываются социофобия и страх «невидимых связей» с другими людьми.</p>
+          </div>
+        </div>
+
+        <div class="timeline reveal">
+          <h3 class="eyebrow">Хронология</h3>
+          <ol class="timeline__list">
+            <li class="timeline__item"><span class="timeline__year">2000</span><p class="timeline__event">Покидает экспедицию Кацураги в Антарктиде за день до Второго удара.</p></li>
+            <li class="timeline__item"><span class="timeline__year">2001</span><p class="timeline__event">У Гэндо и Юи рождается сын Синдзи.</p></li>
+            <li class="timeline__item"><span class="timeline__year">2004</span><p class="timeline__event">Эксперимент с Евой-01: Юи растворяется в Еве. Гэндо отдаляется от сына.</p></li>
+            <li class="timeline__item"><span class="timeline__year">2010</span><p class="timeline__event">Гибель Наоко Акаги. Gehirn преобразован в Nerv, Гэндо — командующий.</p></li>
+            <li class="timeline__item"><span class="timeline__year">2015</span><p class="timeline__event">Вызывает Синдзи в Токио-3, чтобы тот пилотировал Еву-01.</p></li>
+            <li class="timeline__item"><span class="timeline__year">2016</span><p class="timeline__event">Третий удар: Рей отвергает Гэндо, и его план рушится.</p></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 02 МОТИВАЦИЯ ===================== -->
+    <section class="section" id="motivation" aria-labelledby="motivation-title">
+      <div class="container section__inner">
+        <div class="section-head reveal">
+          <p class="eyebrow">02 — Что им движет</p>
+          <h2 class="section-head__title" id="motivation-title">Мотивация</h2>
+        </div>
+        <div class="intro reveal">
+          <p class="intro__text">Всё, что делает Гэндо, подчинено одной цели — снова увидеть Юи. Ради неё он готов обмануть Seele, пожертвовать сыном и судьбой всего человечества.</p>
+          <p class="intro__text">Холодность и жестокость командующего — не цель, а защита: он боится близости и уверен, что приносит людям только боль.</p>
+        </div>
+        <div class="cards">
+          <article class="card reveal">
+            <h3 class="card__title">Цель</h3>
+            <p class="card__text">Воссоединиться с Юи, чья душа осталась внутри Евы-01. Власть и спасение человечества для него вторичны.</p>
+          </article>
+          <article class="card reveal">
+            <h3 class="card__title">Средство</h3>
+            <p class="card__text">Сценарий Seele — Проект комплементации. Гэндо подменяет его своим: соединить Адама, вживлённого в его ладонь, с Лилит через Рей.</p>
+          </article>
+          <article class="card reveal">
+            <h3 class="card__title">Страх</h3>
+            <p class="card__text">Боится, что не может быть любим, и избегает сына, считая, что рядом с ним Синдзи будет только страдать.</p>
+          </article>
+          <article class="card reveal">
+            <h3 class="card__title">Цена</h3>
+            <p class="card__text">Синдзи, Рей, Рицуко, Мисато — все становятся для него инструментами. В финале он лишь просит у сына прощения.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 03 NERV ===================== -->
+    <section class="section section--dark" id="nerv" aria-labelledby="nerv-title">
+      <div class="container section__inner">
+        <div class="section-head reveal">
+          <p class="eyebrow">03 — Мир персонажа</p>
+          <h2 class="section-head__title" id="nerv-title">Организация Nerv</h2>
+        </div>
+        <div class="intro reveal">
+          <p class="intro__text">Nerv — военизированное специальное учреждение. Формально это частная организация под контролем ООН, но на деле она от неё независима, кроме финансирования. Тайно её поддерживает Seele, которая контролирует и саму ООН.</p>
+          <p class="intro__text">Официальная цель — защищать человечество от Ангелов с помощью Евангелионов и не допустить Третьего удара. Настоящая — проект совершенствования человечества. Штаб — огромная база в подземной пещере ГеоФронт под Токио-3.</p>
+        </div>
+        <div class="cards">
+          <article class="card card--raised reveal">
+            <h3 class="card__title">Ключевые фигуры</h3>
+            <ul class="card__list">
+              <li>Гэндо Икари — командующий</li>
+              <li>Кодзо Фуюцуки — заместитель командующего</li>
+              <li>Мисато Кацураги — глава тактического отдела</li>
+              <li>Рицуко Акаги — руководитель проекта «E»</li>
+              <li>Рёдзи Кадзи — «специальный инспектор»</li>
+            </ul>
+          </article>
+          <article class="card card--raised reveal">
+            <h3 class="card__title">Отделы</h3>
+            <ul class="card__list">
+              <li>Тактический — координирует Евы в бою</li>
+              <li>Технический — разработка и ремонт Ев, анализ Ангелов</li>
+              <li>Служба безопасности — защита от терактов</li>
+              <li>Связи с общественностью — контроль информации</li>
+            </ul>
+          </article>
+          <article class="card card--raised reveal">
+            <h3 class="card__title">История</h3>
+            <ul class="card__list">
+              <li>Истоки — засекреченная организация Gehirn</li>
+              <li>Прикрытие — лаборатория искусственной эволюции ООН</li>
+              <li>2010 год — Gehirn реорганизован в Nerv</li>
+              <li>Повод — завершение штаба в Токио-3 и Magi</li>
+            </ul>
+          </article>
+          <article class="card card--raised reveal">
+            <h3 class="card__title">Технологии и филиалы</h3>
+            <ul class="card__list">
+              <li>Magi — суперкомпьютеры, свои наборы почти на каждой базе</li>
+              <li>Евангелионы — базы строят и обслуживают Евы</li>
+              <li>Nerv-03 — крупнейший филиал в сериале</li>
+              <li>Magi 06 — набор суперкомпьютеров в Пекине</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 04 SEELE ===================== -->
+    <section class="section" id="seele" aria-labelledby="seele-title">
+      <div class="container section__inner">
+        <div class="section-head reveal">
+          <p class="eyebrow">04 — Тень над Nerv</p>
+          <h2 class="section-head__title" id="seele-title">Seele</h2>
+        </div>
+        <div class="intro reveal">
+          <p class="intro__text">Seele (нем. «душа») — тайная организация, которая стоит за Nerv. Через Комитет по комплементации человечества ООН она управляет финансированием и решениями Nerv.</p>
+          <p class="intro__text">Seele опирается на пророчества Свитков Мёртвого моря и считает себя вправе решать судьбу всего человечества.</p>
+        </div>
+        <div class="cards">
+          <article class="card reveal">
+            <h3 class="card__title">Кто они</h3>
+            <p class="card__text">Совет из двенадцати членов во главе с Килем Лоренцем. На заседаниях они появляются как чёрные монолиты с надписью SOUND ONLY.</p>
+          </article>
+          <article class="card reveal">
+            <h3 class="card__title">Цель</h3>
+            <p class="card__text">Исполнить пророчества Свитков и провести Проект комплементации — превратить человечество в единое существо.</p>
+          </article>
+          <article class="card reveal">
+            <h3 class="card__title">Методы</h3>
+            <p class="card__text">Финансируют Nerv, через Институт Мардука выбирают пилотов, а в финале посылают войска и серийные Евы.</p>
+          </article>
+          <article class="card reveal">
+            <h3 class="card__title">Конфликт с Гэндо</h3>
+            <p class="card__text">Гэндо формально подчиняется Seele, но тайно ведёт свою игру. Узнав об этом, Seele решают захватить Nerv силой.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 05 ГАЛЕРЕЯ ===================== -->
+    <section class="section section--dark" id="gallery" aria-labelledby="gallery-title">
+      <div class="container section__inner">
+        <div class="section-head reveal">
+          <p class="eyebrow">05 — Адаптации</p>
+          <h2 class="section-head__title" id="gallery-title">Галерея</h2>
+        </div>
+        <p class="text reveal">Гэндо в разных адаптациях: листайте стрелками, выбирайте миниатюру или точку. Клик по кадру открывает его крупно.</p>
+
+        <div class="slider reveal" aria-roledescription="карусель" aria-label="Гэндо в разных адаптациях">
+          <div class="slider__stage">
+            <ul class="slider__track">
+              <li class="slider__slide">
+                <button class="slider__frame" type="button" aria-label="Открыть кадр 1 крупно">
+                  <img class="slider__img" src="assets/images/gallery-1.jpg" alt="Гэндо в сериале «Neon Genesis Evangelion» (1995)" width="1280" height="960">
+                </button>
+              </li>
+              <li class="slider__slide">
+                <button class="slider__frame" type="button" aria-label="Открыть кадр 2 крупно">
+                  <img class="slider__img" src="assets/images/gallery-2.jpg" alt="Гэндо в фильме «The End of Evangelion» (1997)" width="1600" height="900" loading="lazy">
+                </button>
+              </li>
+              <li class="slider__slide">
+                <button class="slider__frame" type="button" aria-label="Открыть кадр 3 крупно">
+                  <img class="slider__img" src="assets/images/gallery-3.jpg" alt="Гэндо в тетралогии «Rebuild of Evangelion» (2007–2021)" width="1600" height="680" loading="lazy">
+                </button>
+              </li>
+              <li class="slider__slide">
+                <button class="slider__frame" type="button" aria-label="Открыть кадр 4 крупно">
+                  <img class="slider__img slider__img--contain" src="assets/images/gallery-4.jpg" alt="Гэндо в манге Ёсиюки Садамото (1994–2013)" width="800" height="1250" loading="lazy">
+                </button>
+              </li>
+              <li class="slider__slide">
+                <button class="slider__frame" type="button" aria-label="Открыть кадр 5 крупно">
+                  <img class="slider__img slider__img--contain" src="assets/images/gallery-5.jpg" alt="Гэндо в манге «Shinji Ikari Raising Project» (2005–2016)" width="1015" height="1564" loading="lazy">
+                </button>
+              </li>
+            </ul>
+            <button class="arrow slider__arrow slider__arrow--prev" type="button" aria-label="Предыдущий слайд">←</button>
+            <button class="arrow slider__arrow slider__arrow--next" type="button" aria-label="Следующий слайд">→</button>
+            <span class="slider__counter" aria-live="polite">01 / 05</span>
+          </div>
+
+          <div class="slider__captions">
+            <div class="slider__caption is-active">
+              <div class="slider__name"><p class="eyebrow">1995</p><h3 class="slider__title">Сериал «Neon Genesis Evangelion»</h3></div>
+              <p class="text">Классический образ: командующий за столом, руки сцеплены перед лицом, очки скрывают взгляд. Холодный и немногословный.</p>
+            </div>
+            <div class="slider__caption">
+              <div class="slider__name"><p class="eyebrow">1997</p><h3 class="slider__title">Фильм «The End of Evangelion»</h3></div>
+              <p class="text">Финал его плана: Гэндо пытается через Рей воссоединиться с Юи, но Рей отвергает его. Перед гибелью он признаётся в своих страхах.</p>
+            </div>
+            <div class="slider__caption">
+              <div class="slider__name"><p class="eyebrow">2007–2021</p><h3 class="slider__title">Тетралогия «Rebuild of Evangelion»</h3></div>
+              <p class="text">Переосмысление истории. В «3.0+1.0» Гэндо впервые сам рассказывает о своём одиночестве и о том, как встреча с Юи изменила его жизнь.</p>
+            </div>
+            <div class="slider__caption">
+              <div class="slider__name"><p class="eyebrow">1994–2013</p><h3 class="slider__title">Манга Ёсиюки Садамото</h3></div>
+              <p class="text">Гэндо показан более человечным: больше внимания уделено его юности и знакомству с Юи.</p>
+            </div>
+            <div class="slider__caption">
+              <div class="slider__name"><p class="eyebrow">2005–2016</p><h3 class="slider__title">Манга «Shinji Ikari Raising Project»</h3></div>
+              <p class="text">Комедийная альтернативная вселенная: Юи жива, а грозный командующий оказывается неловким отцом семейства.</p>
+            </div>
+          </div>
+
+          <div class="slider__thumbs" role="tablist" aria-label="Миниатюры">
+            <button class="slider__thumb is-active" type="button" role="tab" aria-label="Слайд 1"><img src="assets/images/gallery-1.jpg" alt="" width="1280" height="960" loading="lazy"></button>
+            <button class="slider__thumb" type="button" role="tab" aria-label="Слайд 2"><img src="assets/images/gallery-2.jpg" alt="" width="1600" height="900" loading="lazy"></button>
+            <button class="slider__thumb" type="button" role="tab" aria-label="Слайд 3"><img src="assets/images/gallery-3.jpg" alt="" width="1600" height="680" loading="lazy"></button>
+            <button class="slider__thumb" type="button" role="tab" aria-label="Слайд 4"><img src="assets/images/gallery-4.jpg" alt="" width="800" height="1250" loading="lazy"></button>
+            <button class="slider__thumb" type="button" role="tab" aria-label="Слайд 5"><img src="assets/images/gallery-5.jpg" alt="" width="1015" height="1564" loading="lazy"></button>
+          </div>
+
+          <div class="slider__dots">
+            <button class="slider__dot is-active" type="button" aria-label="Слайд 1"></button>
+            <button class="slider__dot" type="button" aria-label="Слайд 2"></button>
+            <button class="slider__dot" type="button" aria-label="Слайд 3"></button>
+            <button class="slider__dot" type="button" aria-label="Слайд 4"></button>
+            <button class="slider__dot" type="button" aria-label="Слайд 5"></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 06 ЦИТАТЫ ===================== -->
+    <section class="section" id="quotes" aria-labelledby="quotes-title">
+      <div class="container section__inner">
+        <div class="section-head reveal">
+          <p class="eyebrow">06 — Глазами других</p>
+          <h2 class="section-head__title" id="quotes-title">Что о нём говорят</h2>
+        </div>
+        <div class="quotes">
+          <figure class="quote reveal">
+            <img class="quote__avatar" src="assets/images/avatar-ritsuko.jpg" alt="Рицуко Акаги" width="56" height="56" loading="lazy">
+            <div class="quote__body">
+              <blockquote class="quote__text">«Её спас командующий Икари. Он открыл раскалённый люк голыми руками».</blockquote>
+              <figcaption class="eyebrow">— Рицуко Акаги, эпизод 5</figcaption>
+            </div>
+          </figure>
+          <figure class="quote reveal">
+            <img class="quote__avatar" src="assets/images/avatar-fuyutsuki.jpg" alt="Кодзо Фуюцуки" width="56" height="56" loading="lazy">
+            <div class="quote__body">
+              <blockquote class="quote__text">«Думаю, для Икари и его сына жить порознь — естественно».</blockquote>
+              <figcaption class="eyebrow">— Кодзо Фуюцуки, эпизод 2</figcaption>
+            </div>
+          </figure>
+          <figure class="quote reveal">
+            <img class="quote__avatar" src="assets/images/avatar-shinji.jpg" alt="Синдзи Икари" width="56" height="56" loading="lazy">
+            <div class="quote__body">
+              <blockquote class="quote__text">«Мне кажется, я ненавижу его… но теперь я уже не уверен».</blockquote>
+              <figcaption class="eyebrow">— Синдзи Икари, эпизод 16</figcaption>
+            </div>
+          </figure>
+          <figure class="quote reveal">
+            <img class="quote__avatar" src="assets/images/avatar-ritsuko.jpg" alt="Рицуко Акаги" width="56" height="56" loading="lazy">
+            <div class="quote__body">
+              <blockquote class="quote__text">«Командующий Икари верил, что ты придёшь, и всё подготовил».</blockquote>
+              <figcaption class="eyebrow">— Рицуко Акаги, обращаясь к Синдзи</figcaption>
+            </div>
+          </figure>
+          <figure class="quote reveal">
+            <img class="quote__avatar" src="assets/images/avatar-yui.jpg" alt="Юи Икари" width="56" height="56" loading="lazy">
+            <div class="quote__body">
+              <blockquote class="quote__text">«Значит, ты боялся Синдзи».</blockquote>
+              <figcaption class="eyebrow">— Юи Икари, The End of Evangelion</figcaption>
+            </div>
+          </figure>
+          <figure class="quote reveal">
+            <img class="quote__avatar" src="assets/images/avatar-kaworu.jpg" alt="Каору Нагиса" width="56" height="56" loading="lazy">
+            <div class="quote__body">
+              <blockquote class="quote__text">«Ты просто убегаешь. Отвергаешь мир, пока он не успел тебя ранить».</blockquote>
+              <figcaption class="eyebrow">— Каору Нагиса, The End of Evangelion</figcaption>
+            </div>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 07 КОММЕНТАРИИ СОЗДАТЕЛЕЙ ===================== -->
+    <section class="section section--dark" id="creators" aria-labelledby="creators-title">
+      <div class="container section__inner">
+        <div class="section-head reveal">
+          <p class="eyebrow">07 — Взгляд создателей</p>
+          <h2 class="section-head__title" id="creators-title">Комментарии создателей</h2>
+        </div>
+        <div class="creators">
+          <article class="creator reveal">
+            <div class="creator__author">
+              <img class="creator__photo" src="assets/images/creator-anno.jpg" alt="Хидэаки Анно" width="64" height="64" loading="lazy">
+              <div>
+                <h3 class="creator__name">Хидэаки Анно</h3>
+                <p class="creator__role">Режиссёр и автор сериала</p>
+              </div>
+            </div>
+            <blockquote class="creator__text">«Все персонажи „Евангелиона“ — отражения разных сторон меня самого».</blockquote>
+            <p class="eyebrow">Пересказ интервью 1990-х</p>
+          </article>
+          <article class="creator reveal">
+            <div class="creator__author">
+              <img class="creator__photo" src="assets/images/creator-sadamoto.jpg" alt="Ёсиюки Садамото" width="64" height="64" loading="lazy">
+              <div>
+                <h3 class="creator__name">Ёсиюки Садамото</h3>
+                <p class="creator__role">Дизайнер персонажей, автор манги</p>
+              </div>
+            </div>
+            <p class="creator__text">В своей манге Садамото подробнее показал юность Гэндо и его отношения с Юи: за холодностью командующего скрывается одинокий человек.</p>
+            <p class="eyebrow">О манге «Neon Genesis Evangelion»</p>
+          </article>
+          <article class="creator reveal">
+            <div class="creator__author">
+              <img class="creator__photo" src="assets/images/creator-anno.jpg" alt="Хидэаки Анно" width="64" height="64" loading="lazy">
+              <div>
+                <h3 class="creator__name">Хидэаки Анно</h3>
+                <p class="creator__role">Режиссёр «Rebuild of Evangelion»</p>
+              </div>
+            </div>
+            <p class="creator__text">В финальном фильме Анно впервые дал Гэндо высказаться: монолог о детстве, одиночестве и Юи. Многие зрители увидели в нём самого режиссёра.</p>
+            <p class="eyebrow">Фильм «Евангелион 3.0+1.0», 2021</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 08 ДОПОЛНИТЕЛЬНАЯ ИНФОРМАЦИЯ ===================== -->
+    <section class="section" id="more" aria-labelledby="more-title">
+      <div class="container section__inner">
+        <div class="section-head reveal">
+          <p class="eyebrow">08 — Для тех, кто хочет глубже</p>
+          <h2 class="section-head__title" id="more-title">Дополнительная информация</h2>
+        </div>
+
+        <div class="more">
+          <div class="more__bar reveal">
+            <button class="btn btn--outline more__toggle" type="button" aria-expanded="false" aria-controls="more-content">
+              <span class="more__label more__label--full">Дополнительная информация</span><span class="more__label more__label--short">Подробнее</span>
+              <span class="more__icon" aria-hidden="true">↓</span>
+            </button>
+            <p class="more__hint">Проект E · Свитки · Комплементация · Копьё Лонгина · Адам · Ангелы · Magi · Евангелионы</p>
+          </div>
+
+          <div class="more__content" id="more-content" hidden>
+            <div class="more__group">
+              <h3 class="eyebrow">Проекты и тайны</h3>
+              <div class="info-grid info-grid--3">
+                <article class="info-card">
+                  <img class="info-card__img" src="assets/images/lore-project-e.jpg" alt="Проект E" width="640" height="480" loading="lazy">
+                  <div class="info-card__body">
+                    <h4 class="card__title">Проект E</h4>
+                    <p class="card__text">Секретная программа Nerv (ранее Gehirn) по созданию и применению Евангелионов. Евы созданы на основе Ангелов — Адама и Лилит — и управляются через синхронизацию с пилотом. Руководит проектом Рицуко Акаги.</p>
+                    <p class="info-card__link"><b>Связь с Гэндо:</b> Юи была одной из создательниц Ев и растворилась в Еве-01 во время эксперимента. Для Гэндо Проект E — путь к ней.</p>
+                  </div>
+                </article>
+                <article class="info-card">
+                  <img class="info-card__img" src="assets/images/lore-scrolls.jpg" alt="Свитки Мёртвого моря" width="900" height="655" loading="lazy">
+                  <div class="info-card__body">
+                    <h4 class="card__title">Свитки Мёртвого моря</h4>
+                    <p class="card__text">В мире «Евангелиона» — древние пророческие тексты. В них описаны появление Ангелов, их порядок и путь к Проекту комплементации. Полная версия — «тайные свитки» — известна только Seele.</p>
+                    <p class="info-card__link"><b>Связь с Гэндо:</b> через Seele он знал пророчества заранее. Он покинул экспедицию Кацураги за день до Второго удара — Фуюцуки подозревал, что Гэндо знал о катастрофе.</p>
+                  </div>
+                </article>
+                <article class="info-card">
+                  <img class="info-card__img" src="assets/images/lore-instrumentality.jpg" alt="Проект комплементации человечества" width="900" height="503" loading="lazy">
+                  <div class="info-card__body">
+                    <h4 class="card__title">Проект комплементации человечества</h4>
+                    <p class="card__text">Цель — разрушить барьеры между людьми (АТ-поля) и слить все души в единое существо, избавив человечество от одиночества. Seele видят в этом новую ступень эволюции; итог проекта — Третий удар.</p>
+                    <p class="info-card__link"><b>Связь с Гэндо:</b> он использовал план Seele как прикрытие для своего сценария — соединить Адама в своей руке с Лилит через Рей и снова встретиться с Юи.</p>
+                  </div>
+                </article>
+              </div>
+            </div>
+
+            <div class="more__group">
+              <h3 class="eyebrow">Артефакты и системы</h3>
+              <div class="info-grid info-grid--2">
+                <article class="info-card">
+                  <img class="info-card__img" src="assets/images/lore-lance.jpg" alt="Копьё Лонгина" width="900" height="506" loading="lazy">
+                  <div class="info-card__body">
+                    <h4 class="card__title">Копьё Лонгина</h4>
+                    <p class="card__text">Древний артефакт, способный пробить любое АТ-поле. Хранился в Геофронте, вонзённым в Лилит.</p>
+                    <p class="info-card__link"><b>Связь с Гэндо:</b> по его приказу Рей метнула Копьё в Ангела Араэля, и оно улетело на Луну. Seele сочли это нарушением: без Копья их сценарий оказался под угрозой.</p>
+                  </div>
+                </article>
+                <article class="info-card">
+                  <img class="info-card__img" src="assets/images/lore-adam.jpg" alt="Адам и рука Гэндо" width="640" height="463" loading="lazy">
+                  <div class="info-card__body">
+                    <h4 class="card__title">Адам и рука Гэндо</h4>
+                    <p class="card__text">Адам — первый Ангел, найденный в Антарктиде; эксперимент с ним привёл ко Второму удару. Позже Рёдзи Кадзи тайно доставил Гэндо эмбрион Адама.</p>
+                    <p class="info-card__link"><b>Связь с Гэндо:</b> он вживил эмбрион в свою правую ладонь, чтобы через Рей соединить Адама с Лилит и самому стать центром Третьего удара.</p>
+                  </div>
+                </article>
+                <article class="info-card">
+                  <img class="info-card__img" src="assets/images/lore-angels.jpg" alt="Ангелы" width="900" height="675" loading="lazy">
+                  <div class="info-card__body">
+                    <h4 class="card__title">Ангелы</h4>
+                    <p class="card__text">Загадочные существа, которые один за другим атакуют Токио-3 и стремятся проникнуть в Геофронт. В Nerv считали, что там хранится Адам, — на самом деле это Лилит.</p>
+                    <p class="info-card__link"><b>Связь с Гэндо:</b> о порядке их появления он знал из Свитков Мёртвого моря и готовил Nerv к каждой атаке, используя победы над Ангелами в своём плане.</p>
+                  </div>
+                </article>
+                <article class="info-card">
+                  <img class="info-card__img" src="assets/images/lore-magi.jpg" alt="Суперкомпьютеры Magi" width="900" height="506" loading="lazy">
+                  <div class="info-card__body">
+                    <h4 class="card__title">Magi</h4>
+                    <p class="card__text">Система из трёх суперкомпьютеров — Мельхиор, Бальтазар и Каспар. Наоко Акаги записала в них три стороны своей личности: учёного, матери и женщины.</p>
+                    <p class="info-card__link"><b>Связь с Гэндо:</b> Наоко была близка с Гэндо и погибла в день запуска Magi в 2010 году. Позже он сблизился и с её дочерью Рицуко.</p>
+                  </div>
+                </article>
+              </div>
+            </div>
+
+            <div class="more__group">
+              <h3 class="eyebrow">Евангелионы</h3>
+              <div class="info-grid info-grid--3">
+                <article class="info-card info-card--eva">
+                  <img class="info-card__img" src="assets/images/eva-00.jpg" alt="Евангелион-00" width="326" height="800" loading="lazy">
+                  <div class="info-card__body">
+                    <p class="eyebrow">Прототип</p>
+                    <h4 class="card__title">Ева-00</h4>
+                    <p class="card__text">Первая созданная Ева, использовалась для испытаний. Сначала оранжевая, после ремонта — синяя. Рей уничтожает её вместе с Ангелом Армисаэлем.</p>
+                    <p class="info-card__pilot">Пилот: Рей Аянами</p>
+                  </div>
+                </article>
+                <article class="info-card info-card--eva">
+                  <img class="info-card__img" src="assets/images/eva-01.jpg" alt="Евангелион-01" width="450" height="800" loading="lazy">
+                  <div class="info-card__body">
+                    <p class="eyebrow">Испытательный образец</p>
+                    <h4 class="card__title">Ева-01</h4>
+                    <p class="card__text">Фиолетовая Ева с зелёными вставками. Внутри неё — душа Юи Икари, поэтому Ева способна действовать сама и впадать в берсерк. Главный ключ к плану Гэндо.</p>
+                    <p class="info-card__pilot">Пилот: Синдзи Икари</p>
+                  </div>
+                </article>
+                <article class="info-card info-card--eva">
+                  <img class="info-card__img" src="assets/images/eva-02.jpg" alt="Евангелион-02" width="400" height="800" loading="lazy">
+                  <div class="info-card__body">
+                    <p class="eyebrow">Серийная модель</p>
+                    <h4 class="card__title">Ева-02</h4>
+                    <p class="card__text">Первая серийная Ева, построена в Германии. Красного цвета, рассчитана на ближний бой. Внутри — душа матери Аски, Кёко.</p>
+                    <p class="info-card__pilot">Пилот: Аска Лэнгли Сорью</p>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 09 ОБРАТНАЯ СВЯЗЬ ===================== -->
+    <section class="section section--dark" id="contact" aria-labelledby="contact-title">
+      <div class="container contact">
+        <div class="contact__text reveal">
+          <div class="section-head">
+            <p class="eyebrow">09 — Контакты</p>
+            <h2 class="section-head__title" id="contact-title">Обратная связь</h2>
+          </div>
+          <p class="intro__text">Есть мысли о персонаже или о сайте? Напишите — сообщение придёт автору на почту.</p>
+        </div>
+
+        <div class="form-box reveal">
+          <!-- Форма подключена к Formspree (ID формы: mpprajdg) -->
+          <form class="form" action="https://formspree.io/f/mpprajdg" method="POST" novalidate>
+            <div class="form__row">
+              <div class="field">
+                <label class="field__label" for="name">Имя</label>
+                <input class="field__input" id="name" name="name" type="text" placeholder="Ваше имя" autocomplete="name">
+                <p class="field__error" id="name-error" aria-live="polite"></p>
+              </div>
+              <div class="field">
+                <label class="field__label" for="email">Email</label>
+                <input class="field__input" id="email" name="email" type="email" placeholder="Введите email" autocomplete="email">
+                <p class="field__error" id="email-error" aria-live="polite"></p>
+              </div>
+            </div>
+            <div class="field">
+              <label class="field__label" for="message">Сообщение</label>
+              <textarea class="field__input field__input--area" id="message" name="message" placeholder="Ваше сообщение…" rows="4"></textarea>
+              <p class="field__error" id="message-error" aria-live="polite"></p>
+            </div>
+            <input type="text" name="_gotcha" class="form__trap" tabindex="-1" autocomplete="off">
+            <p class="form__note">Данные будут переданы автору сайта через сервис Formspree.</p>
+            <p class="form__status" aria-live="assertive"></p>
+            <button class="btn btn--primary form__submit" type="submit">Отправить</button>
+          </form>
+
+          <div class="form-success" hidden>
+            <span class="form-success__icon" aria-hidden="true">✓</span>
+            <h3 class="form-success__title">Сообщение отправлено</h3>
+            <p class="text">Спасибо! Автор сайта ответит на указанный email.</p>
+            <button class="btn btn--outline form-success__again" type="button">Отправить ещё</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== ПОДВАЛ ===================== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__info">
+        <a class="logo" href="#top">
+          <img class="logo__emblem" src="assets/images/nerv-logo.webp" alt="" width="40" height="40">
+          <span class="logo__text">GENDO<span class="logo__dot">.</span></span>
+        </a>
+        <p class="footer__copy">Фан-сайт. Neon Genesis Evangelion © Gainax, khara. Образовательный проект.</p>
+        <p class="footer__author">Автор: <span class="footer__nick">@mbufimuka</span></p>
+      </div>
+      <ul class="footer__links">
+        <li><a class="footer__link" href="https://evangelion.fandom.com/ru/wiki/%D0%93%D1%8D%D0%BD%D0%B4%D0%BE_%D0%98%D0%BA%D0%B0%D1%80%D0%B8" target="_blank" rel="noopener">Evangelion Wiki</a></li>
+        <li><a class="footer__link" href="https://wiki.evageeks.org/Gendo_Ikari" target="_blank" rel="noopener">EvaGeeks</a></li>
+        <li><a class="footer__link" href="https://www.imdb.com/title/tt0112159/" target="_blank" rel="noopener">NGE (1995)</a></li>
+        <li><a class="footer__link" href="https://www.imdb.com/title/tt0169858/" target="_blank" rel="noopener">The End of Evangelion</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <!-- Кнопка «Наверх» -->
+  <a class="to-top" href="#top" aria-label="Наверх">↑</a>
+
+  <!-- Окно просмотра изображения -->
+  <div class="lightbox" role="dialog" aria-modal="true" aria-label="Просмотр изображения" hidden>
+    <button class="lightbox__close" type="button" aria-label="Закрыть">✕</button>
+    <button class="lightbox__nav lightbox__nav--prev" type="button" aria-label="Предыдущий кадр">‹</button>
+    <figure class="lightbox__figure">
+      <img class="lightbox__img" src="assets/images/gallery-1.jpg" alt="" loading="lazy">
+      <figcaption class="lightbox__caption">Кадр 1 из 5</figcaption>
+    </figure>
+    <button class="lightbox__nav lightbox__nav--next" type="button" aria-label="Следующий кадр">›</button>
+  </div>
+
+  <script src="scripts/script.js"></script>
+</body>
+</html>
