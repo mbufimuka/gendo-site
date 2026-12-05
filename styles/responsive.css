@@ -1,0 +1,376 @@
+/* =========================================================
+   GENDO. Командующий Nerv — адаптивность
+   Брейкпоинты по макетам Figma:
+   — планшет: 768–1023 px (макет 768),
+   — мобильный: до 767 px (макет 360, не ломается на 320).
+   ========================================================= */
+
+/* ---------- Узкий десктоп / ноутбук (1024–1279 px) ---------- */
+@media (max-width: 1279px) {
+  .hero__title {
+    font-size: 72px;
+    line-height: 80px;
+  }
+
+  .contact {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .slider__caption {
+    grid-template-columns: 1fr 1.6fr;
+  }
+}
+
+/* ---------- Планшет (до 1023 px) ---------- */
+@media (max-width: 1023px) {
+  :root {
+    --gutter: 40px;
+    --section-pad: 96px;
+  }
+
+  /* Hero: одна колонка, текст по центру, пропуск сверху */
+  .hero {
+    background-size: auto 100%;
+  }
+
+  .hero::before {
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0.1) 0%, rgba(0, 0, 0, 0.55) 45%, rgba(0, 0, 0, 0.85) 100%);
+  }
+
+  .hero__inner {
+    flex-direction: column-reverse;
+    justify-content: center;
+    gap: 48px;
+    min-height: 0;
+    padding-top: 72px;
+    padding-bottom: 88px;
+  }
+
+  .hero__content {
+    align-items: center;
+    max-width: none;
+    text-align: center;
+  }
+
+  .hero__title {
+    font-size: 64px;
+    line-height: 72px;
+  }
+
+  .hero__card {
+    flex: none;
+    width: 460px;
+    max-width: 100%;
+  }
+
+  /* О персонаже: фото над текстом, хронология 3×2 */
+  .about {
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+
+  .about__portrait {
+    width: 320px;
+    justify-self: center;
+  }
+
+  .timeline__list {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  /* Вступления и карточки — в одну колонку */
+  .intro {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .intro__text {
+    font-size: 16px;
+    line-height: 26px;
+  }
+
+  .cards,
+  .quotes,
+  .creators {
+    grid-template-columns: 1fr;
+  }
+
+  .quotes {
+    gap: 16px;
+  }
+
+  /* Галерея */
+  .slider__stage {
+    aspect-ratio: 688 / 430;
+  }
+
+  .slider__caption {
+    grid-template-columns: 280px 1fr;
+  }
+
+  /* Дополнительная информация — по 2 в ряд */
+  .info-grid--2,
+  .info-grid--3 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .info-card__body {
+    padding: 24px;
+  }
+
+  /* Обратная связь — в столбик */
+  .contact {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  /* Подвал */
+  .footer__inner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+}
+
+/* ---------- Мобильный (до 767 px) ---------- */
+@media (max-width: 767px) {
+  :root {
+    --gutter: 20px;
+    --header-height: 65px;
+    --section-pad: 72px;
+    --card-pad: 20px;
+  }
+
+  /* Шапка: логотип + бургер */
+  .header__inner {
+    padding-top: 10px;
+    padding-bottom: 10px;
+  }
+
+  .nav {
+    display: none;
+  }
+
+  .burger {
+    display: flex;
+  }
+
+  /* Hero */
+  .hero__inner {
+    gap: 32px;
+    padding-top: 40px;
+    padding-bottom: 56px;
+  }
+
+  .hero__content {
+    gap: 18px;
+    width: 100%;
+  }
+
+  .hero__title {
+    font-size: 44px;
+    line-height: 52px;
+    letter-spacing: -0.5px;
+  }
+
+  .hero__br {
+    display: none;
+  }
+
+  .hero__btn {
+    width: 100%;
+  }
+
+  .hero__card {
+    width: 100%;
+  }
+
+  /* Заголовки разделов */
+  .section-head__title {
+    font-size: 32px;
+    line-height: 40px;
+  }
+
+  /* О персонаже */
+  .about {
+    gap: 32px;
+  }
+
+  .about__portrait {
+    width: 100%;
+    aspect-ratio: 320 / 400;
+  }
+
+  .timeline__list {
+    grid-template-columns: 1fr;
+  }
+
+  /* Галерея: стрелки и точки, без миниатюр */
+  .slider__stage {
+    aspect-ratio: 320 / 220;
+  }
+
+  .slider__arrow {
+    width: 44px;
+    height: 44px;
+  }
+
+  .slider__arrow--prev {
+    left: 8px;
+  }
+
+  .slider__arrow--next {
+    right: 8px;
+  }
+
+  .slider__counter {
+    top: 8px;
+    left: 8px;
+  }
+
+  .slider__caption {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .slider__thumbs {
+    display: none;
+  }
+
+  .slider__dots {
+    justify-content: center;
+  }
+
+  /* Цитаты */
+  .quote {
+    gap: 14px;
+    padding: 20px 20px 20px 35px;
+  }
+
+  .quote::before {
+    top: 20px;
+    bottom: 20px;
+    left: 20px;
+  }
+
+  .quote__avatar {
+    width: 48px;
+    height: 48px;
+  }
+
+  .quote__text,
+  .creator__text {
+    font-size: 18px;
+    line-height: 28px;
+  }
+
+  /* Дополнительная информация */
+  .more__bar {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 16px;
+  }
+
+  .more__toggle {
+    width: 100%;
+  }
+
+  .more__label--full {
+    display: none;
+  }
+
+  .more__label--short {
+    display: inline;
+  }
+
+  .info-grid--2,
+  .info-grid--3 {
+    grid-template-columns: 1fr;
+  }
+
+  .info-card__body {
+    padding: 20px;
+  }
+
+  .info-card--eva .info-card__img {
+    height: 320px;
+  }
+
+  /* Форма: поля друг под другом */
+  .form-box {
+    padding: 20px;
+  }
+
+  .form__row {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .form__submit {
+    width: 100%;
+  }
+
+  /* Подвал — по центру в столбик */
+  .footer__inner {
+    align-items: center;
+    padding-top: 32px;
+    padding-bottom: 32px;
+    text-align: center;
+  }
+
+  .footer__info {
+    align-items: center;
+  }
+
+  .footer__links {
+    justify-content: center;
+    gap: 8px 20px;
+  }
+
+  .footer__links li + li::before {
+    display: none;
+  }
+
+  /* Кнопка «Наверх» */
+  .to-top {
+    right: 16px;
+    bottom: 16px;
+  }
+
+  /* Окно просмотра */
+  .lightbox {
+    flex-wrap: wrap;
+    align-content: center;
+    gap: 16px;
+    padding: 72px 16px 24px;
+  }
+
+  .lightbox__figure {
+    order: -1;
+    width: 100%;
+  }
+
+  .lightbox__img {
+    max-height: calc(100vh - 220px);
+  }
+}
+
+/* ---------- Очень узкие экраны (до 359 px) ---------- */
+@media (max-width: 359px) {
+  :root {
+    --gutter: 16px;
+  }
+
+  .hero__title {
+    font-size: 38px;
+    line-height: 46px;
+  }
+
+  .logo__text {
+    font-size: 20px;
+  }
+
+  .mobile-menu__link {
+    font-size: 26px;
+  }
+}
